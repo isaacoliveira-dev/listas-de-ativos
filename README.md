@@ -2,10 +2,11 @@
 
 # 📋 Lista de Ativos
 
-**Prática de funções e exibição de dados com Python**
+### Um exercício de Python para praticar funções e organização de informações.
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/Nível-Iniciante-brightgreen?style=for-the-badge" />
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Nível](https://img.shields.io/badge/Nível-Iniciante-brightgreen?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Em%20desenvolvimento-blue?style=for-the-badge)
 
 </div>
 
@@ -13,9 +14,15 @@
 
 ## 💡 Sobre o projeto
 
-Exercício introdutório em Python para praticar a criação e chamada de funções e a exibição de informações no terminal.
+O **Lista de Ativos** é um exercício introdutório desenvolvido em Python para praticar a criação e a chamada de funções, além da exibição de informações no terminal.
 
-A versão atual apresenta dados de exemplo de registros de ativos. O projeto serve como base para explorar formas melhores de armazenar e manipular informações.
+A versão atual apresenta dados de exemplo relacionados a registros de ativos. O projeto serve como ponto de partida para estudar maneiras de organizar, armazenar e manipular informações.
+
+## 🎯 Problema e proposta
+
+**Ponto de partida:** compreender como funções podem organizar tarefas e como informações podem ser apresentadas de maneira estruturada.
+
+**Proposta:** utilizar Python para trabalhar com registros simples e evoluir gradualmente para operações de consulta e cadastro.
 
 ## 🧠 Conceitos praticados
 
@@ -23,16 +30,18 @@ A versão atual apresenta dados de exemplo de registros de ativos. O projeto ser
 - Parâmetros.
 - Exibição de informações com `print()`.
 - Organização de dados simples.
+- Estruturação básica de um programa.
 
-## 🧰 Tecnologia
+## 🛠️ Tecnologia utilizada
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
-## 📁 Estrutura
+## 📁 Estrutura do projeto
 
 ```text
 listas-de-ativos/
-└── listas_de_ativos.py
+├── listas_de_ativos.py
+└── README.md
 ```
 
 ## ▶️ Como executar
@@ -48,17 +57,28 @@ python listas_de_ativos.py
 
 No Windows, também é possível utilizar `py listas_de_ativos.py`.
 
-## 🔭 Próximas melhorias
+## 🌱 Próximas melhorias
 
-- Utilizar os parâmetros recebidos pela função.
-- Guardar registros em listas ou dicionários.
-- Permitir cadastrar e consultar ativos.
-- Melhorar a validação e a formatação dos dados.
+- [ ] Utilizar melhor os parâmetros recebidos pela função.
+- [ ] Armazenar registros em listas ou dicionários.
+- [ ] Permitir cadastrar e consultar ativos.
+- [ ] Melhorar a validação e a formatação dos dados.
 
-## 📌 Status
+## 📚 Aprendizados
 
-<img src="https://img.shields.io/badge/Status-Projeto%20de%20estudo-blue?style=flat-square" />
+O exercício reforça a importância das funções para dividir um programa em partes menores, facilitar a organização do código e preparar a base para aplicações mais completas.
 
-## 👨‍💻 Autor
+## 👨‍💻 Desenvolvedor
 
-**Isaac Oliveira Pizo** · Estudante de Desenvolvimento de Sistemas
+**Isaac Oliveira Pizo**  
+Estudante do Ensino Médio integrado ao Técnico em Desenvolvimento de Sistemas.
+
+[![GitHub](https://img.shields.io/badge/GitHub-Visite%20meu%20perfil-181717?style=for-the-badge&logo=github)](https://github.com/isaacoliveira-dev)
+
+---
+
+<div align="center">
+
+📋 **Organizar informações é também aprender a organizar o código.**
+
+</div>
